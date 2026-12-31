@@ -1,6 +1,6 @@
 export default async () => {
   return Response.json({
-    count: 47,
+    count: 53,
     capacity: 128,
     updated: new Date().toISOString()
   });
